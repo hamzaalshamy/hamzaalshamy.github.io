@@ -130,6 +130,9 @@ section.block { border-top: 1px solid var(--line); padding-block: clamp(36px, 4.
 .work { margin-top: clamp(28px, 3.5vw, 40px); display: grid; }
 .work-label { font-family: var(--display); font-style: italic; font-weight: 400; font-size: 20px; letter-spacing: -0.005em; color: var(--ink); margin: clamp(32px, 4vw, 44px) 0 12px; }
 .work-label + .work { margin-top: 0; }
+.work-sub { font-family: var(--font); font-size: 14px; font-weight: 400; color: var(--muted); margin: 4px 0 10px; }
+.work + .work-sub { margin-top: 14px; }
+.work-sub + .work { margin-top: 0; }
 .paper { display: grid; grid-template-columns: minmax(0, 1fr) 200px 92px; gap: 4px 32px; padding: 18px 0; border-top: 1px solid var(--line); }
 .thumb { grid-column: 3; grid-row: 1 / span 2; align-self: start; display: block; width: 92px; border-radius: 4px; overflow: hidden; background: #fff; box-shadow: 0 1px 0 rgba(255,255,255,0.06), 0 10px 24px rgba(0,0,0,0.35); transform-origin: top right; transition: transform .35s var(--ease), box-shadow .35s var(--ease); }
 .thumb img { display: block; width: 100%; height: auto; }
@@ -305,7 +308,8 @@ nav.top { view-transition-name: topnav; }
 
     <p class="dg-after">I’m interested in studying these effects across different contexts, such as cognition, social behavior, and well-being. My work combines behavioral experiments, social media data, and computational methods, including NLP and machine learning.</p>
 
-    <h3 class="work-label">Manuscripts &amp; preprints</h3>
+    <h3 class="work-label">Select papers</h3>
+    <h4 class="work-sub">Manuscripts</h4>
     <div class="work">
       <div class="paper">
         <div>
@@ -343,7 +347,7 @@ nav.top { view-transition-name: topnav; }
       </div>
     </div>
 
-    <h3 class="work-label">Research in progress</h3>
+    <h4 class="work-sub">In progress</h4>
     <div class="work">
       <div class="paper">
         <div>
